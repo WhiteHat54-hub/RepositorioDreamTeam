@@ -10,9 +10,9 @@ public class Juego {
     // --- NÚCLEO: Definición de Datos (FASE 1) ---
     // Esta parte os la damos HECHA. Es el "contrato" del núcleo.
 
-    private static String descripcionJuego = "No sabes qué ha pasado. Justo cuando terminabas las clases te quedaste el último como siempre recogiendo tus cosas. " +
-            "Pero algo pasó. Lo último que recuerdas es que sentiste mucho frío y todo se volvió oscuro. Ahora estás en tu clase, pero es de noche y el instituto está cerrado." +
-            "¿Nadie te ha visto? ¿Por qué las limpiadoras no te han despertado?";
+    private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
+            "llamada Anton IA. A tus pies hay una pistola de portales sin carga con un papel pegado 'En la sala final te espera para invitarte a desayunar churritos, " +
+            "busca los paVos para que funcione la pistola'";
 
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
