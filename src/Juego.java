@@ -17,10 +17,17 @@ public class Juego {
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
-            "Estás en tu aula, el aula 103. Hay una puerta a la DERECHA.",  // Posición 0
-            "Estás en el pasillo principal. Hay puertas a la DERECHA y a la IZQUIDA.", // Posición 1
-            "Estás en el aula 105. Hay una puerta a la IZQUIERDA y has visto una 'llave' en una mesa.", // Posición 2
-            // Borra las habitaciones y escribe las tuyas
+            "La habitación esta vacía, a excepción de un cubo desproporcionado, del tamaño de una mesa",
+
+
+            "Un gran laberinto se abre ante ti, un laberinto de setos y rosas con espinas, atrevesarías los setos pero por desgracia para ti sufres una fuerte alergia a las espinas y a las flores bonitas así que solo te queda cruzar el laberinto"
+
+
+            "Un enorme agujero en el suelo se abre ante ti, tan profundo que no puedes ver el fondo, miras al horizonte y consigues ver la puerta de la salida. Unas plataformas circulares flotan sobre el abismo hasta la puerta de salida, cada una tiene unas letras:"
+
+
+            "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'. Acto seguido te despiertas en tu cama, todo era un sueño, estás en la primera habitación"
+
     };
 
     // Los objetos que hay en cada habitación.
