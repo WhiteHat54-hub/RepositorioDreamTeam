@@ -11,8 +11,7 @@ public class Juego {
     // Esta parte os la damos HECHA. Es el "contrato" del núcleo.
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
-            "llamada Anton IA. A tus pies hay una pistola de portales sin carga con un papel pegado 'En la sala final te espera para invitarte a desayunar churritos, " +
-            "busca los paVos para que funcione la pistola'";
+            "llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'PISTOLADEPORTALES-NEITOR Instrucciones: 1) introduce una moneda, 2) pulsa el gatillo y dispara sobre una superficie sólida, 3) crea un portal y atraviésalo. (No se admiten devoluciones, ni siquiera entre dimensiones)";
 
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
