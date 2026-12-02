@@ -16,15 +16,9 @@ public class Juego {
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
-            "La habitación esta vacía, a excepción de un cubo desproporcionado, del tamaño de una mesa. A tu izquierda hay una puerta y a tu derecha está el cubo",
-
-
-            "Un gran laberinto se abre ante ti, un laberinto de setos y rosas con espinas, atrevesarías los setos pero por desgracia para ti sufres una fuerte alergia a las espinas y a las flores bonitas así que solo te queda cruzar el laberinto",
-
-
-            "Un enorme agujero en el suelo se abre delante ti, tan profundo que no puedes ver el fondo, miras al horizonte y consigues ver la puerta de la salida. Unas plataformas circulares flotan sobre el abismo hasta la puerta de salida, cada una tiene unas letras, tendrás que saltar de una en una hasta la puerta:",
-
-
+            "La habitación esta vacía, a excepción de un cubo desproporcionado a un lado, un paVo y una apuesta a la derecha",
+            "Una habitación ruinosa con un paVo y una puesta a la derecha",
+            "Una habitación con la salida bloqueada y un paVo",
             "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'. Acto seguido te despiertas en tu cama, todo era un sueño, estás donde empezaste con una pistola de vórtices y una nota"
 
     };
