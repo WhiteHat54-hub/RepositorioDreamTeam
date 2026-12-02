@@ -33,7 +33,7 @@ public class Juego {
     // TODO: (Skin) Rellenad esto con vuestros objetos
     private static String[][] objetosMapa = {
             {"paVo", "cubo"},           // Objetos en Habitación 0
-            {"laberinto", "paVo"},           // Objetos en Habitación 1
+            {null, "paVo"},           // Objetos en Habitación 1
             {"nota", "paVo"},      // Objetos en Habitación 2
     };
 
