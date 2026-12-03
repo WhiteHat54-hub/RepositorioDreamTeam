@@ -37,7 +37,36 @@ public class Juego {
 
     // Variable que guarda la posición actual del jugador
     private static int habitacionActual = 0; // Empezamos en la primera habitación
+    private static boolean Derecha () {
+        int salida = 0;
+        for (int i = 0; i < inventario.length; i++) {
+            if (inventario[i] != null) {
+                if (inventario[i].equals("paVo")) {
+                    salida++;
+                }
+            }
+        }
+        if (habitacionActual < 2 || salida == 3) {
+            habitacionActual++;
+            System.out.print("habitacion " + habitacionActual);
+            if (habitacionActual == 3 && salida == 3) {
+                System.out.println("\n"+habitaciones[habitacionActual]);
+                return false;
+            }
+        } else {
+            System.out.print("No hay salida");
+        }
+        return true;
+    }
 
+    private static void Izquierda() {
+        if (habitacionActual > 0) {
+            habitacionActual--;
+            System.out.print("habitacion " + habitacionActual);
+        } else {
+            System.out.print("No hay salida");
+        }
+    }
     // --- FIN DE LA DEFINICIÓN DE DATOS ---
 
 
@@ -63,8 +92,10 @@ public class Juego {
             String comando = teclado.nextLine();
             switch (comando) {
                 case "Derecha":
+                    jugando = Derecha();
                     break;
                 case "Izquierda":
+                    Izquierda();
                     break;
                 case "Mirar":
                     break;
@@ -78,7 +109,7 @@ public class Juego {
                     break;
                 default:
                     System.out.println("Ese comando no sirve, escribe 'Ayuda' para ver las opciones");
-
+            }
                     /*
             TODO 4: Crear un 'switch' o una estructura 'if-else if'
              para procesar el 'comando' del usuario.
