@@ -12,7 +12,7 @@ public class Juego {
     static Scanner teclado = new Scanner(System.in);
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
-            "llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'PISTOLADEPORTALES-NEITOR Instrucciones: 1) introduce una moneda, 2) pulsa el gatillo y dispara sobre una superficie sólida, 3) crea un portal y atraviésalo. (No se admiten devoluciones, ni siquiera entre dimensiones)";
+            "llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres paVo para salir'";
 
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
@@ -99,6 +99,18 @@ public class Juego {
             System.out.print(" nada");
         }
     }
+    private static void Inventario() {
+        boolean vacio=true;
+        for (int i = 0; i < inventario.length; i++) {
+            if (inventario[i] != null) {
+                System.out.print(inventario[i] + " ");
+                vacio=false;
+            }
+        }
+        if (vacio){
+            System.out.print("no tienes nada");
+        }
+    }
     // --- FIN DE LA DEFINICIÓN DE DATOS ---
 
 
@@ -135,6 +147,7 @@ public class Juego {
                     Coger();
                     break;
                 case "Inventario":
+                    Inventario();
                     break;
                 case "Ayuda":
                     break;
