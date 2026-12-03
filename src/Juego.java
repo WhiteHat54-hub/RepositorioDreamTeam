@@ -67,6 +67,38 @@ public class Juego {
             System.out.print("No hay salida");
         }
     }
+    private static void Coger() {
+        int nada = 0;
+        System.out.print("en la havitancion hay");
+        for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
+            if (objetosMapa[habitacionActual][i] != null) {
+                System.out.print(" " + objetosMapa[habitacionActual][i]);
+            } else {
+                nada++;
+            }
+        }
+        if (nada < objetosMapa[habitacionActual].length) {
+            System.out.print("\n> ");
+            String coger = teclado.nextLine();
+            for (int j = 0; j < objetosMapa[habitacionActual].length; j++) {
+                if (objetosMapa[habitacionActual][j] == null) {
+                    continue;
+                }
+                if (objetosMapa[habitacionActual][j].equals(coger)) {
+                    objetosMapa[habitacionActual][j] = null;
+                    for (int k = 0; k < inventario.length; k++) {
+                        if (inventario[k] == null) {
+                            inventario[k] = coger;
+                            System.out.print("cogiste " + inventario[k]);
+                            break;
+                        }
+                    }
+                }
+            }
+        } else {
+            System.out.print(" nada");
+        }
+    }
     // --- FIN DE LA DEFINICIÓN DE DATOS ---
 
 
@@ -100,6 +132,7 @@ public class Juego {
                 case "Mirar":
                     break;
                 case "Coger":
+                    Coger();
                     break;
                 case "Inventario":
                     break;
