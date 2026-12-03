@@ -12,7 +12,7 @@ public class Juego {
     static Scanner teclado = new Scanner(System.in);
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
-            "llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres paVo para salir'";
+            "\n llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres paVo para salir'";
 
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
@@ -20,7 +20,8 @@ public class Juego {
             "La habitación esta vacía, a excepción de un cubo desproporcionado a un lado, un paVo y una apuesta a la derecha",
             "Una habitación ruinosa con un paVo y una puesta a la derecha",
             "Una habitación con la salida bloqueada y un paVo",
-            "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'. Acto seguido te despiertas en tu cama, todo era un sueño, estás donde empezaste con una pistola de vórtices y una nota"
+            "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'." +
+                    "\n Acto seguido te despiertas en tu cama, todo era un sueño, estás donde empezaste con una pistola de vórtices y una nota"
 
     };
 
@@ -142,6 +143,7 @@ public class Juego {
                     Izquierda();
                     break;
                 case "Mirar":
+                    System.out.println(habitaciones[habitacionActual]);
                     break;
                 case "Coger":
                     Coger();
