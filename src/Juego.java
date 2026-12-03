@@ -152,6 +152,7 @@ public class Juego {
                 case "Ayuda":
                     break;
                 case "Salir":
+                    jugando = false;
                     break;
                 default:
                     System.out.println("Ese comando no sirve, escribe 'Ayuda' para ver las opciones");
