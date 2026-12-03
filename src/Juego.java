@@ -150,10 +150,11 @@ public class Juego {
                     Inventario();
                     break;
                 case "Ayuda":
+                    System.out.println("Los comandos son 'Salir' = salimos directamente, 'Ayuda' = nos muestra los comandos, 'Inventario' = te dice qué tienes en el inventario, 'Derecha' = giras a la derecha, 'Izquierda' = giras a la izquierda," +
+                            "\n'Mirar' = describe el objeto, 'Coger' = agarra el objeto");
                     break;
                 case "Salir":
                     jugando = false;
-
                     break;
                 default:
                     System.out.println("Ese comando no sirve, escribe 'Ayuda' para ver las opciones");
