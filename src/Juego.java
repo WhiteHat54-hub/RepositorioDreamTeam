@@ -9,6 +9,7 @@ public class Juego {
 
     // --- NÚCLEO: Definición de Datos (FASE 1) ---
     // Esta parte os la damos HECHA. Es el "contrato" del núcleo.
+    static Scanner teclado = new Scanner(System.in);
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
             "llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'PISTOLADEPORTALES-NEITOR Instrucciones: 1) introduce una moneda, 2) pulsa el gatillo y dispara sobre una superficie sólida, 3) crea un portal y atraviésalo. (No se admiten devoluciones, ni siquiera entre dimensiones)";
@@ -59,9 +60,26 @@ public class Juego {
 
             // TODO 3: Leer el comando del usuario por teclado
             System.out.print("\n> ");
-            //String comando = ...;
+            String comando = teclado.nextLine();
+            switch (comando) {
+                case "Derecha":
+                    break;
+                case "Izquierda":
+                    break;
+                case "Mirar":
+                    break;
+                case "Coger":
+                    break;
+                case "Inventario":
+                    break;
+                case "Ayuda":
+                    break;
+                case "Salir":
+                    break;
+                default:
+                    System.out.println("Ese comando no sirve, escribe 'Ayuda' para ver las opciones");
 
-            /*
+                    /*
             TODO 4: Crear un 'switch' o una estructura 'if-else if'
              para procesar el 'comando' del usuario.
              Debe gestionar como mínimo: "ayuda", "mirar", "inventario",
@@ -69,11 +87,11 @@ public class Juego {
              */
 
 
-        }
+            }
 
-        System.out.println("¡Gracias por jugar!");
-        scanner.close();
-    }
+            System.out.println("¡Gracias por jugar!");
+            scanner.close();
+        }
 
     /*
     (Opcional - Buenas Prácticas)
@@ -82,4 +100,4 @@ public class Juego {
     private static void procesarComandoCoger(String comando) { ... }
     private static void mostrarInfoHabitacion() { ... }
     */
-}
+    }
