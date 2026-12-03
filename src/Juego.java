@@ -9,6 +9,7 @@ public class Juego {
 
     // --- NÚCLEO: Definición de Datos (FASE 1) ---
     // Esta parte os la damos HECHA. Es el "contrato" del núcleo.
+    static Scanner teclado = new Scanner(System.in);
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
             "llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'PISTOLADEPORTALES-NEITOR Instrucciones: 1) introduce una moneda, 2) pulsa el gatillo y dispara sobre una superficie sólida, 3) crea un portal y atraviésalo. (No se admiten devoluciones, ni siquiera entre dimensiones)";
@@ -16,16 +17,10 @@ public class Juego {
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
-            "La habitación esta vacía, a excepción de un cubo desproporcionado, del tamaño de una mesa",
-
-
-            "Un gran laberinto se abre ante ti, un laberinto de setos y rosas con espinas, atrevesarías los setos pero por desgracia para ti sufres una fuerte alergia a las espinas y a las flores bonitas así que solo te queda cruzar el laberinto"
-
-
-            "Un enorme agujero en el suelo se abre ante ti, tan profundo que no puedes ver el fondo, miras al horizonte y consigues ver la puerta de la salida. Unas plataformas circulares flotan sobre el abismo hasta la puerta de salida, cada una tiene unas letras:"
-
-
-            "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'. Acto seguido te despiertas en tu cama, todo era un sueño, estás en la primera habitación"
+            "La habitación esta vacía, a excepción de un cubo desproporcionado a un lado, un paVo y una apuesta a la derecha",
+            "Una habitación ruinosa con un paVo y una puesta a la derecha",
+            "Una habitación con la salida bloqueada y un paVo",
+            "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'. Acto seguido te despiertas en tu cama, todo era un sueño, estás donde empezaste con una pistola de vórtices y una nota"
 
     };
 
@@ -33,7 +28,7 @@ public class Juego {
     // TODO: (Skin) Rellenad esto con vuestros objetos
     private static String[][] objetosMapa = {
             {"paVo", "cubo"},           // Objetos en Habitación 0
-            {"laberinto", "paVo"},           // Objetos en Habitación 1
+            {null, "paVo"},           // Objetos en Habitación 1
             {"nota", "paVo"},      // Objetos en Habitación 2
     };
 
@@ -65,9 +60,26 @@ public class Juego {
 
             // TODO 3: Leer el comando del usuario por teclado
             System.out.print("\n> ");
-            //String comando = ...;
+            String comando = teclado.nextLine();
+            switch (comando) {
+                case "Derecha":
+                    break;
+                case "Izquierda":
+                    break;
+                case "Mirar":
+                    break;
+                case "Coger":
+                    break;
+                case "Inventario":
+                    break;
+                case "Ayuda":
+                    break;
+                case "Salir":
+                    break;
+                default:
+                    System.out.println("Ese comando no sirve, escribe 'Ayuda' para ver las opciones");
 
-            /*
+                    /*
             TODO 4: Crear un 'switch' o una estructura 'if-else if'
              para procesar el 'comando' del usuario.
              Debe gestionar como mínimo: "ayuda", "mirar", "inventario",
@@ -75,11 +87,11 @@ public class Juego {
              */
 
 
-        }
+            }
 
-        System.out.println("¡Gracias por jugar!");
-        scanner.close();
-    }
+            System.out.println("¡Gracias por jugar!");
+            scanner.close();
+        }
 
     /*
     (Opcional - Buenas Prácticas)
@@ -88,4 +100,4 @@ public class Juego {
     private static void procesarComandoCoger(String comando) { ... }
     private static void mostrarInfoHabitacion() { ... }
     */
-}
+    }
