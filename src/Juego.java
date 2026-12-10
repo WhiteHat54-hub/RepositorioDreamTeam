@@ -12,14 +12,14 @@ public class Juego {
     static Scanner teclado = new Scanner(System.in);
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
-            "\nllamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres paVo para salir'";
+            "\nllamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres pavo para salir'";
 
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
             "La habitación esta vacía, a excepción de un cubo desproporcionado a un lado, un paVo y una puerta a la derecha",
             "Una habitación ruinosa con un paVo, una puerta a la derecha y otra a la izquierda",
-            "Una habitación con la salida bloqueada, un paVo y una puerta a la izquierda",
+            "Una habitación con la salida a la derecha, pero solo podrás cruzar con los tres pavos, un paVo, una nota y una puerta a la izquierda",
             "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'." +
                     "\n Acto seguido te despiertas en tu cama, todo era un sueño, estás donde empezaste con una pistola de vórtices y una nota"
 
@@ -38,6 +38,11 @@ public class Juego {
 
     // Variable que guarda la posición actual del jugador
     private static int habitacionActual = 0; // Empezamos en la primera habitación
+
+    /**
+     * Aqui preparamos el código para que puedas guirar a la derecha
+     * @return //devuelve un mensasje de la siguiente habitación y en caso de que tengas los pavos podrás salir por la derecha
+     */
     private static boolean Derecha () {
         int salida = 0;
         for (int i = 0; i < inventario.length; i++) {
@@ -60,6 +65,12 @@ public class Juego {
         return true;
     }
 
+    /**
+     *
+     * Aquí preparamos el código para que puedas guirar a la izquierda.
+     * Devuelve un mensasje de la siguiente habitación
+     *
+     */
     private static void Izquierda() {
         if (habitacionActual > 0) {
             habitacionActual--;
@@ -68,6 +79,13 @@ public class Juego {
             System.out.print("No hay salida");
         }
     }
+
+    /**
+     *
+     * Aquí preparamos el código para que puedas coger un objeto y almacenarlo en el inventario.
+     * Te indica los objetos que hay para que puedas escribir cuál quieres, en caso de que no haya nada te lo dice
+     *
+     */
     private static void Coger() {
         int nada = 0;
         System.out.println("en la habitación hay los siguientes objetos:");
@@ -100,6 +118,11 @@ public class Juego {
             System.out.print("- no hay nada");
         }
     }
+
+    /**
+     * Abres tu inventario para ver los objetos que tienes.
+     * En caso de no haber nada te lo dice
+     */
     private static void Inventario() {
         boolean vacio=true;
         for (int i = 0; i < inventario.length; i++) {
