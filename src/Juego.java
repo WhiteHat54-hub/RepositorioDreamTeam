@@ -12,14 +12,14 @@ public class Juego {
     static Scanner teclado = new Scanner(System.in);
 
     private static String descripcionJuego = "Nuestro intrépida protagonista despierta en una sala, ha sido secuestrada por una malvada inteligencia artificial" +
-            "\n llamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres paVo para salir'";
+            "\nllamada Anton IA. A sus pies, hay una pistola futurista con un papel pegado: 'Encuentra los tres paVo para salir'";
 
     // El mapa de habitaciones.
     // TODO: (Skin) ¡Rellenad esto con vuestras descripciones!
     private static String[] habitaciones = {
-            "La habitación esta vacía, a excepción de un cubo desproporcionado a un lado, un paVo y una apuesta a la derecha",
-            "Una habitación ruinosa con un paVo y una puesta a la derecha",
-            "Una habitación con la salida bloqueada y un paVo",
+            "La habitación esta vacía, a excepción de un cubo desproporcionado a un lado, un paVo y una puerta a la derecha",
+            "Una habitación ruinosa con un paVo, una puerta a la derecha y otra a la izquierda",
+            "Una habitación con la salida bloqueada, un paVo y una puerta a la izquierda",
             "¡Enhorabuena!, has llegado a la última habitación. Bermudo te aplaude y te aprueba el proyecto y te dice que 'eres un puto crack'." +
                     "\n Acto seguido te despiertas en tu cama, todo era un sueño, estás donde empezaste con una pistola de vórtices y una nota"
 
@@ -28,9 +28,9 @@ public class Juego {
     // Los objetos que hay en cada habitación.
     // TODO: (Skin) Rellenad esto con vuestros objetos
     private static String[][] objetosMapa = {
-            {"paVo", "cubo"},           // Objetos en Habitación 0
-            {null, "paVo"},           // Objetos en Habitación 1
-            {"nota", "paVo"},      // Objetos en Habitación 2
+            {"pavo", "cubo"},           // Objetos en Habitación 0
+            {null, "pavo"},           // Objetos en Habitación 1
+            {"nota", "pavo"},      // Objetos en Habitación 2
     };
 
     // El inventario del jugador. Tamaño fijo.
@@ -63,24 +63,24 @@ public class Juego {
     private static void Izquierda() {
         if (habitacionActual > 0) {
             habitacionActual--;
-            System.out.print("habitacion " + habitacionActual);
+            System.out.print("habitación " + habitacionActual);
         } else {
             System.out.print("No hay salida");
         }
     }
     private static void Coger() {
         int nada = 0;
-        System.out.print("en la havitancion hay");
+        System.out.println("en la habitación hay los siguientes objetos:");
         for (int i = 0; i < objetosMapa[habitacionActual].length; i++) {
             if (objetosMapa[habitacionActual][i] != null) {
-                System.out.print(" " + objetosMapa[habitacionActual][i]);
+                System.out.println("-un " + objetosMapa[habitacionActual][i]);
             } else {
                 nada++;
             }
         }
         if (nada < objetosMapa[habitacionActual].length) {
             System.out.print("\n> ");
-            String coger = teclado.nextLine();
+            String coger = teclado.nextLine().toLowerCase();
             for (int j = 0; j < objetosMapa[habitacionActual].length; j++) {
                 if (objetosMapa[habitacionActual][j] == null) {
                     continue;
@@ -90,14 +90,14 @@ public class Juego {
                     for (int k = 0; k < inventario.length; k++) {
                         if (inventario[k] == null) {
                             inventario[k] = coger;
-                            System.out.print("cogiste " + inventario[k]);
+                            System.out.print("cogiste el " + inventario[k]);
                             break;
                         }
                     }
                 }
             }
         } else {
-            System.out.print(" nada");
+            System.out.print("- no hay nada");
         }
     }
     private static void Inventario() {
@@ -124,9 +124,10 @@ public class Juego {
         System.out.println("------------------------------------------");
 
         // TODO 1a: Muestra la descripción general del juego
-
+        System.out.println(descripcionJuego);
         // TODO 1b: Muestra la descripción de la primera habitación
-        // Pista: System.out.println(habitaciones[...]);
+        // Pista:
+        System.out.print(habitaciones[0]);
 
 
         // TODO 2: Iniciar el bucle principal del juego (game loop)
@@ -134,28 +135,28 @@ public class Juego {
 
             // TODO 3: Leer el comando del usuario por teclado
             System.out.print("\n> ");
-            String comando = teclado.nextLine();
+            String comando = teclado.nextLine().toLowerCase();
             switch (comando) {
-                case "Derecha":
+                case "derecha":
                     jugando = Derecha();
                     break;
-                case "Izquierda":
+                case "izquierda":
                     Izquierda();
                     break;
-                case "Mirar":
+                case "mirar":
                     System.out.println(habitaciones[habitacionActual]);
                     break;
-                case "Coger":
+                case "coger":
                     Coger();
                     break;
-                case "Inventario":
+                case "inventario":
                     Inventario();
                     break;
-                case "Ayuda":
-                    System.out.println("Los comandos son 'Salir' = salimos directamente, 'Ayuda' = nos muestra los comandos, 'Inventario' = te dice qué tienes en el inventario, 'Derecha' = giras a la derecha, 'Izquierda' = giras a la izquierda," +
-                            "\n'Mirar' = describe el objeto, 'Coger' = agarra el objeto");
+                case "ayuda":
+                    System.out.println("Los comandos son 'Salir' = salimos directamente, 'Ayuda' = nos muestra los comandos, 'Inventario' = te dice qué tienes en el inventario, 'Derecha' = giras a la derecha, " +
+                            "\n'Izquierda' = giras a la izquierda, 'Mirar' = describe el objeto, 'Coger' = agarra el objeto");
                     break;
-                case "Salir":
+                case "salir":
                     jugando = false;
                     break;
                 default:
