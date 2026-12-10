@@ -47,7 +47,7 @@ public class Juego {
         int salida = 0;
         for (int i = 0; i < inventario.length; i++) {
             if (inventario[i] != null) {
-                if (inventario[i].equals("paVo")) {
+                if (inventario[i].equals("pavo")) {
                     salida++;
                 }
             }
